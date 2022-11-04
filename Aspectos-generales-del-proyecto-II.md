@@ -1,1 +1,0 @@
-**Documentación externa del código Inmersive checkers**
